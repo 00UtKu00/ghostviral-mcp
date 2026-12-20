@@ -1,5 +1,7 @@
 # GhostViral MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-00utku00-ghostviral-mcp-3a22d06b/badge.svg)](https://www.tensorblock.co/mcp/servers/github-00utku00-ghostviral-mcp-3a22d06b)
+
 A remote [Model Context Protocol](https://modelcontextprotocol.io) server that lets an AI agent make a finished faceless video on a [GhostViral AI](https://ghostviralai.com) account: script, licensed stock footage, voiceover, captions, sound and an MP4.
 
 - **Endpoint:** `https://ghostviralai.com/mcp` (Streamable HTTP)
