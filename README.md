@@ -14,7 +14,9 @@ This repository holds the public description of the server (this README and `ser
 
 - Vertical 9:16 Shorts, Reels and TikToks of 15, 30, 45 or 60 seconds (1080×1920)
 - Horizontal 16:9 YouTube videos of 5, 8 or 12 minutes (1920×1080)
-- Visuals are licensed stock video and photos (Pexels, Pixabay and open-licence archives), never AI-generated faces or clips
+- Visuals from one of three sources: licensed stock video and photos (Pexels, Pixabay and open-licence archives), animation drawn in code, or AI pictures
+- Blocky 3D "In this town" toy stories, drawn in code from one impossible rule ([examples](https://ghostviralai.com/toytown))
+- Photo slideshows for TikTok and Instagram
 - Script, voice and captions in 32 languages
 
 ## Connect
@@ -47,7 +49,7 @@ claude mcp add --transport http ghostviral https://ghostviralai.com/mcp
 }
 ```
 
-The first tool call opens the GhostViral sign-in page. New accounts get 60 free credits, no card.
+The first tool call opens the GhostViral sign-in page. New accounts get 2 free credits, enough for 2 Standard videos up to 60 seconds, no card.
 
 ## How an agent uses it
 
@@ -89,7 +91,7 @@ Every tool carries a title and read-only or destructive hints, so clients can as
 
 ## Pricing
 
-Free trial: 60 credits, no card; free exports carry a watermark. Paid plans from $4.99 a week. A 30-second Short with an AI voice costs 15 credits. Details: https://ghostviralai.com/pricing
+Free trial: 2 credits, no card; free exports carry a watermark. A Standard stock or animation video up to 60 seconds costs 1 credit; an AI video costs 2. Paid plans start at $19 a month for 15 credits. Details: https://ghostviralai.com/pricing
 
 ## Privacy and support
 
